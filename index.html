@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riya Patil — Growth, Marketing & Analytics</title>
+<meta name="description" content="Riya Patil — MBA candidate at Columbia Business School (Marketing & Analytics) and Founding Growth at Orthogonal (YC W26).">
+<style>
+  :root{
+    --cu:#B9D9EB; --cu-soft:#E8F3F9; --navy:#0B2A4A; --ink:#1d2b3a; --muted:#566676;
+    --bg:#FAFCFD; --card:#fff; --line:#D7E6EF; --accent:#1D5C8F;
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth; scroll-padding-top:72px}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
+    color:var(--ink);background:var(--bg);line-height:1.6;font-size:16px}
+  a{color:var(--accent)}
+  a:hover{color:var(--navy)}
+  /* Nav */
+  nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line)}
+  .nav-in{max-width:1040px;margin:0 auto;display:flex;align-items:center;gap:20px;padding:12px 20px}
+  .brand{font-weight:700;color:var(--navy);text-decoration:none;letter-spacing:.02em;margin-right:auto}
+  .nav-links{display:flex;gap:4px;flex-wrap:wrap}
+  .nav-links a{text-decoration:none;color:var(--muted);font-size:.92rem;padding:6px 12px;border-radius:999px}
+  .nav-links a:hover{background:var(--cu-soft);color:var(--navy)}
+  /* Hero */
+  header.hero{background:linear-gradient(160deg,var(--cu) 0%,var(--cu-soft) 55%,var(--bg) 100%);padding:72px 20px 56px}
+  .wrap{max-width:1040px;margin:0 auto}
+  .hero h1{font-size:clamp(2.2rem,5vw,3.4rem);color:var(--navy);margin:0 0 6px;letter-spacing:-.01em}
+  .hero .tag{font-size:1.15rem;color:var(--navy);opacity:.85;margin:0 0 18px;max-width:640px}
+  .pills{display:flex;flex-wrap:wrap;gap:10px}
+  .pill{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;border-radius:999px;background:var(--navy);
+    color:#fff;text-decoration:none;font-size:.92rem;font-weight:500}
+  .pill.alt{background:#fff;color:var(--navy);border:1px solid var(--line)}
+  .pill:hover{color:#fff;background:var(--accent)}
+  .pill.alt:hover{color:var(--navy);background:var(--cu-soft)}
+  /* Tiles */
+  .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:36px}
+  .tile{display:block;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;
+    text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s}
+  .tile:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgba(11,42,74,.08);color:var(--ink)}
+  .tile .k{font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);font-weight:600}
+  .tile .v{font-weight:600;color:var(--navy);margin-top:4px}
+  .tile .s{font-size:.88rem;color:var(--muted)}
+  /* Sections */
+  main section{padding:56px 20px;border-top:1px solid var(--line)}
+  h2{font-size:1.6rem;color:var(--navy);margin:0 0 24px;display:flex;align-items:center;gap:12px}
+  h2::before{content:"";width:28px;height:4px;background:var(--cu);border-radius:2px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;margin-bottom:18px}
+  .row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}
+  .org{font-weight:700;color:var(--navy);font-size:1.1rem;margin:0}
+  .meta{color:var(--muted);font-size:.9rem;text-align:right}
+  .desc{font-style:italic;color:var(--muted);margin:2px 0 10px;font-size:.95rem}
+  .role{font-weight:600;color:var(--ink);margin:0}
+  .role + .role{margin-top:0}
+  ul{margin:10px 0 0;padding-left:20px}
+  li{margin-bottom:8px}
+  .detail{margin:6px 0 0}
+  .detail b{color:var(--navy);font-weight:600}
+  .badge{display:inline-block;font-size:.75rem;background:var(--cu-soft);color:var(--navy);border:1px solid var(--cu);
+    padding:2px 10px;border-radius:999px;margin-left:6px;vertical-align:middle;font-weight:600}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+  .chip{background:var(--cu-soft);border:1px solid var(--line);color:var(--navy);padding:5px 12px;border-radius:999px;font-size:.88rem}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  @media (max-width:760px){
+    .two{grid-template-columns:1fr}
+    .nav-links{display:none}
+    .meta{text-align:left}
+  }
+  footer{padding:40px 20px;text-align:center;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);background:#fff}
+  footer a{margin:0 8px}
+  .top{position:fixed;right:18px;bottom:18px;background:var(--navy);color:#fff;width:42px;height:42px;border-radius:50%;
+    display:grid;place-items:center;text-decoration:none;opacity:.85}
+  .top:hover{color:#fff;opacity:1}
+</style>
+</head>
+<body>
+
+<nav aria-label="Primary">
+  <div class="nav-in">
+    <a class="brand" href="#top">Riya Patil</a>
+    <div class="nav-links">
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#additional">Skills &amp; Interests</a>
+      <a href="portfolio.html">Portfolio</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <h1>Riya Patil</h1>
+    <p class="tag">Growth and marketing person who likes data and building things. I'm an MBA candidate at Columbia Business School, and Founding Growth at Orthogonal (YC W26).</p>
+    <div class="pills">
+      <a class="pill" href="mailto:rpatil27@gsb.columbia.edu">Email</a>
+      <a class="pill alt" href="https://www.linkedin.com/in/riya-p-07b476b7" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="pill alt" href="https://github.com/rp3324-alt" target="_blank" rel="noopener">GitHub</a>
+    </div>
+
+    <div class="tiles">
+      <a class="tile" href="#education"><div class="k">Education</div><div class="v">Columbia MBA ’27 · NYU BA ’20</div><div class="s">Marketing &amp; Analytics</div></a>
+      <a class="tile" href="#projects"><div class="k">Select Project</div><div class="v">Agentic AI in E‑Commerce</div><div class="s">With Prof. Yash Kanoria, 2026</div></a>
+      <a class="tile" href="portfolio.html"><div class="k">Portfolio</div><div class="v">Project gallery</div><div class="s">See each project</div></a>
+      <a class="tile" href="#experience"><div class="k">Experience</div><div class="v">Orthogonal · FHN · Fleishman Hillard</div><div class="s">Growth, GTM, product marketing</div></a>
+      <a class="tile" href="#additional"><div class="k">Skills &amp; Interests</div><div class="v">SQL, Tableau, PostHog, Claude Code…</div><div class="s">Plus art and vegan cooking</div></a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="wrap">
+      <h2>Education</h2>
+      <div class="two">
+        <div class="card">
+          <div class="row"><p class="org">Columbia Business School</p><span class="meta">New York, NY<br>2025–2027</span></div>
+          <p class="role">MBA, Marketing &amp; Analytics Track, May 2027</p>
+          <p class="detail"><b>Honors:</b> Carson Family Current-Use Scholarship Fund</p>
+          <p class="detail"><b>Member:</b> Marketing Club, Media Management Association, Technology &amp; AI Club, Non-Profit Board Leadership Program (selected)</p>
+        </div>
+        <div class="card">
+          <div class="row"><p class="org">New York University</p><span class="meta">New York, NY<br>2016–2020</span></div>
+          <p class="role">BA, Global Liberal Studies, May 2020</p>
+          <p class="detail"><b>Honors:</b> <i>magna cum laude</i>, 2020 University Honors Scholar and Founders' Day Award</p>
+          <p class="detail"><b>Internships:</b> FTI Consulting: Strategic Communications (Financial Services), Jordon Porco Foundation: Marketing &amp; Comms</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SELECT PROJECTS -->
+  <section id="projects">
+    <div class="wrap">
+      <h2>Select Projects</h2>
+      <div class="card">
+        <div class="row"><p class="org">Agentic AI in E-Commerce Marketplaces: Personalization, Price Discovery &amp; Consumer Financial Outcomes</p><span class="meta">2026</span></div>
+        <p class="desc">Advisor: Prof. Yash Kanoria, Risk &amp; Operations, Columbia Business School</p>
+        <ul>
+          <li>Designed a 3-phase testing methodology across 4 agentic AI platforms and digital marketplaces, simulating 10 consumer personas to analyze how AI tools curate marketplace recommendations and pricing; authored report with findings: pricing disparities across retailers, biased routing toward a narrow set of platforms, and deceptive BNPL framing on high-ticket items.</li>
+        </ul>
+        <p class="detail"><a href="projects/agentic-ai-ecommerce.html">Project page →</a> · <a href="portfolio.html">All projects</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="wrap">
+      <h2>Experience</h2>
+
+      <div class="card">
+        <div class="row"><p class="org">Orthogonal <span class="badge">YC W26</span></p><span class="meta">San Francisco, CA<br>2026–Present</span></div>
+        <p class="desc">AI infrastructure connecting agents to tools via an API marketplace to discover, access, and pay for tools</p>
+        <p class="role">Founding Growth</p>
+        <ul>
+          <li>First growth hire reporting to the CEO and CTO (offered full-time role); owned GTM end-to-end through the company’s $4.3M seed, spanning positioning, launch strategy, and partner marketing.</li>
+          <li>Led partner launches for 10+ API integrations (e.g., RocketReach, Coresignal, Financial Datasets), helping scale the marketplace to 120+ providers as monthly paid API calls grew ~6x (36K → 213K, May–Aug).</li>
+          <li>Built growth analytics in Supabase, PostHog, and Attio tracking API volume, signups, and cohorts to guide GTM priorities as credit purchases grew 2.4x and paying accounts grew 37%.</li>
+          <li>Shipped 25+ PRs using Claude Code, Codex, and Orthogonal’s in-house coding agent, launching marketing webpages and demo sites without dedicated engineering support.</li>
+          <li>Spoke at a Privy-hosted event in SF and translated AI payments tech for developer, partner, and investor audiences through an x402 ecosystem report, a newsletter, and launch campaigns across company and CEO channels.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="row"><p class="org">Financial Health Network (FHN)</p><span class="meta">New York, NY<br>2022–2025</span></div>
+        <p class="desc">Financial services consultancy focused on consumer insights, digital products, and marketing events</p>
+        <p class="role">Senior Associate, Workplace Solutions</p>
+        <p class="role">Associate, Workplace Solutions</p>
+        <ul>
+          <li>Owned go-to-market (GTM) strategy and product development for a B2B demand generation product; led a 7-person cross-functional team (product, marketing, design) to launch a digital product and campaign reaching 12K professionals and driving 500+ site visits weekly through HubSpot-tracked funnel optimization.</li>
+          <li>Led multi-channel digital campaigns for fintech GTM reports across social, earned, and field events including FHN’s annual conference EMERGE (~850 attendees) driving demand pipeline and contributing to $1M+ in fundraising (+250% YoY).</li>
+          <li>Directed market research and competitive analysis including large-scale surveys (avg. n=10K) across B2B and B2C fintech products, publishing 15 assets reaching 100+ F500s and fintechs, including FHN's top 2 demand generation assets (2023–2024).</li>
+          <li>Led customer discovery with executive working groups to define product requirements and user journeys; partnered with design to prototype and validate MVPs, setting North Star and GTM goals for a fintech lending solution.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="row"><p class="org">Fleishman Hillard</p><span class="meta">Chicago, IL<br>2021–2022</span></div>
+        <p class="desc">Global marketing and communications agency within Omnicom Group</p>
+        <p class="role">Assistant Account Executive, Corporate Reputation (Acting Product Marketer)</p>
+        <ul>
+          <li>Owned product brand positioning strategy for F500 tech/fintech and financial services clients; conducted market research and user sentiment analysis to inform GTM, contributing to $1M+ ARR core account growth.</li>
+          <li>Led brand and GTM messaging for the IPO launch of a crypto-enabled investment platform, coordinating marketing partners (paid and social) on launch sequencing, contributing to above-expected share price performance at launch.</li>
+          <li>Drove launch of a customer-story centered campaign for a global enterprise IT solutions provider, producing internal communications (email marketing, intranet content, webpage wireframes) that contributed to 2x ARR growth for the account.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ADDITIONAL INFORMATION -->
+  <section id="additional">
+    <div class="wrap">
+      <h2>Additional Information</h2>
+      <div class="two">
+        <div class="card">
+          <p class="org">Skills</p>
+          <div class="chips">
+            <span class="chip">SQL</span><span class="chip">Excel (advanced)</span><span class="chip">Tableau</span><span class="chip">Google Analytics</span>
+            <span class="chip">Regression Modeling</span><span class="chip">HubSpot</span><span class="chip">A/B testing</span><span class="chip">Segmentation</span>
+            <span class="chip">Cluster Analysis</span><span class="chip">CLV/CAC</span><span class="chip">Qualtrics</span><span class="chip">Figma</span>
+            <span class="chip">Miro</span><span class="chip">Canva</span><span class="chip">Supabase</span><span class="chip">PostHog</span><span class="chip">Attio</span>
+            <span class="chip">Claude Code</span><span class="chip">Codex</span><span class="chip">Wireframing</span><span class="chip">JIRA</span><span class="chip">Agile</span>
+          </div>
+        </div>
+        <div class="card">
+          <p class="org">Interests</p>
+          <p class="detail">Exploring ancient, Impressionist, and contemporary art, and developing fusion vegan recipes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div><a href="mailto:rpatil27@gsb.columbia.edu">rpatil27@gsb.columbia.edu</a> · <a href="https://www.linkedin.com/in/riya-p-07b476b7" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/rp3324-alt" target="_blank" rel="noopener">GitHub</a></div>
+  <p>© 2026 Riya Patil</p>
+</footer>
+
+<a class="top" href="#top" aria-label="Back to top">↑</a>
+
+</body>
+</html>
